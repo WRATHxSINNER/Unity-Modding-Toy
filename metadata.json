@@ -1,0 +1,6 @@
+{
+  "name": "Unity Mod Advisor",
+  "description": "Inspect Unity games and APKs, scaffold BepInEx setups, inspect textures, and generate shader and material templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
